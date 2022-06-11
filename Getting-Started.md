@@ -2,10 +2,6 @@ Let's write our first program with Cubic!
 
 In this guide, you will learn how to and create a basic program with Cubic.
 
-### Chapters
-* [Adding Cubic to your project](#adding-cubic-to-your-project)
-* [Writing your first program](#writing-your-first-program)
-
 ## Adding Cubic to your project
 If you are already familiar with adding stuff to your project, feel free to skip this chapter.
 
