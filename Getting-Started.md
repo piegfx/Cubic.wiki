@@ -5,19 +5,11 @@ In this guide, you will learn how to and create a basic program with Cubic.
 ## Adding Cubic to your project
 If you are already familiar with adding stuff to your project, feel free to skip this chapter.
 
-If you haven't downloaded Cubic already, there are three ways to get it.
-* [Install the nuget package (recommended)](https://www.nuget.org/packages/Cubic/).
-* [Directly download the master ZIP](https://github.com/IsometricSoftware/Cubic/archive/refs/heads/master.zip), and extract it.
+If you haven't downloaded Cubic already, there are two ways to get it.
+* [Directly download the ZIP](https://github.com/piegfx/Cubic/archive/refs/heads/Cubic.Next.zip), and extract it.
 * Install [git](https://git-scm.com/download/win) and run `git clone https://github.com/IsometricSoftware/Cubic.git` in your chosen folder (for example a folder called `Programming`).
 
 Let's add it to our project!
-
-#### Nuget (Recommended)
-This is the recommended way to add Cubic to your project.
-
-As mentioned above, [install the nuget package](https://www.nuget.org/packages/Cubic/) first. If you are using an IDE, please make sure you have prerelease packages enabled, otherwise the engine won't show up.
-
-To get the latest version, simply type `dotnet add package Cubic` into your project's directory.
 
 #### Using git
 If your project doesn't have a solution, type `dotnet new sln` to add one to your project.
