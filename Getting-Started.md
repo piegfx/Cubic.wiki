@@ -7,7 +7,7 @@ If you are already familiar with adding stuff to your project, feel free to skip
 
 If you haven't downloaded Cubic already, there are two ways to get it.
 * [Directly download the ZIP](https://github.com/piegfx/Cubic/archive/refs/heads/Cubic.Next.zip), and extract it.
-* Install [git](https://git-scm.com/download/win) and run `git clone https://github.com/IsometricSoftware/Cubic.git` in your chosen folder (for example a folder called `Programming`).
+* Install [git](https://git-scm.com/download/win) and run `git clone https://github.com/piegfx/Cubic.git` in your chosen folder (for example a folder called `Programming`).
 
 Let's add it to our project!
 
