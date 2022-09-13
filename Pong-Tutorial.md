@@ -4,7 +4,3 @@ This tutorial will utilize the majority of the basic features required in order 
 making the things that you want to!
 
 For basic setup, make sure you've read the [Getting Started](https://github.com/piegfx/Cubic/wiki/Getting-Started) page.
-
-# Understanding the Entity Component architectural pattern
-This engine is based off of an EC system, derived from a full ECS.
-In essence, this means that you'll create "entities" that act as containers or identifiers for collections of data, that you attribute data, or  "components" to.
