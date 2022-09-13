@@ -1,5 +1,5 @@
 In order to start developing with Cubic, let's go over some basic concepts integral to the engine.  
-These concepts are used as the core structural aspect of how every program with the engine is made. This guide will go over each aspect and explain how it works and how they relate to each other.
+These concepts are used as the core structural aspect of how every program with the engine is made. This guide will go over each aspect, explaining how they work and how they relate to each other.
 
 # Understanding the Entity Component architectural pattern
 This engine is based off of an EC system, derived from a full [ECS](https://en.wikipedia.org/wiki/Entity_component_system).
