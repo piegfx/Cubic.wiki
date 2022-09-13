@@ -20,4 +20,4 @@ When we start up our example game, we load into a start menu with options for st
 * Pause State
 * End State
 
-![alt text](https://imgur.com/a/ciGBTgz)
+![alt text](https://i.imgur.com/GeRqYzv.png)
