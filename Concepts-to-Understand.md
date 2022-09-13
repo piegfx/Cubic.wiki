@@ -1,7 +1,7 @@
 In order to start developing with Cubic, let's go over some basic concepts integral to the engine.  
 This guide will go over each core aspect of the engine, explaining how they work and how they relate to each other.
 
-# Understanding the Entity Component architectural pattern
+# EC Pattern
 This engine is based off of an EC system, derived from a full [ECS](https://en.wikipedia.org/wiki/Entity_component_system).
 
 Entities represent containers, or identifiers for collections of data. Each entity would act to simulate a gameobject in your world.
