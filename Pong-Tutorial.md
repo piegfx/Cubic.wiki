@@ -3,3 +3,4 @@ In order to start learning the in and outs of the engine, let's write a simple l
 This tutorial will utilize the majority of the basic features required in order to make your way around this engine, so that you can start
 making the things that you want to.
 
+For basic setup, make sure you've read the 
