@@ -6,6 +6,7 @@ This engine is based off of an EC system, derived from a full [ECS](https://en.w
 
 Entities represent containers, or identifiers for collections of data. Each entity would act to simulate a gameobject in your world.
 
+
 A component would represent 
 
 # States
